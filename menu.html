@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Étlap és itallap | BP PB – Budapest Pub</title>
+    <meta name="description" content="BP PB, téglafalas pub Budapesten: étlap és itallap.">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script>tailwind.config = { theme: { extend: { fontFamily: { cim: ['"Alfa Slab One"', 'serif'], sans: ['Karla', 'sans-serif'] } } } }</script>
+</head>
+
+<body class="bg-stone-950 font-sans text-stone-200">
+    <img src="https://images.unsplash.com/photo-1457092716468-97352752b749?auto=format&fit=crop&w=1600&q=60" alt=""
+        class="fixed inset-0 -z-10 h-full w-full object-cover opacity-25">
+    <!-- KÖZÖS FEJLÉC: partials/header.php -->
+    <header class="bg-stone-950/95">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 p-4">
+            <a href="index.html" class="font-cim text-3xl text-amber-300">BP PB</a>
+            <nav class="hidden gap-5 lg:flex"><a href="index.html" class=" hover:text-amber-200">Főoldal</a><a
+                    href="menu.html" class=" text-amber-300 underline underline-offset-8" aria-current=page>Étlap és
+                    itallap</a><a href="foglalas.html" class=" hover:text-amber-200">Asztalfoglalás</a><a
+                    href="esemenyek.html" class=" hover:text-amber-200">Események</a><a href="galeria.html"
+                    class=" hover:text-amber-200">Galéria</a><a href="rolunk.html"
+                    class=" hover:text-amber-200">Rólunk</a><a href="kapcsolat.html"
+                    class=" hover:text-amber-200">Kapcsolat</a></nav>
+            <details class="lg:hidden">
+                <summary class="cursor-pointer rounded border border-stone-600 px-3 py-2">Menü</summary>
+                <nav class="mt-2 flex flex-col"><a href="index.html" class="py-2 hover:text-amber-200">Főoldal</a><a
+                        href="menu.html" class="py-2 text-amber-300 underline underline-offset-8"
+                        aria-current=page>Étlap és itallap</a><a href="foglalas.html"
+                        class="py-2 hover:text-amber-200">Asztalfoglalás</a><a href="esemenyek.html"
+                        class="py-2 hover:text-amber-200">Események</a><a href="galeria.html"
+                        class="py-2 hover:text-amber-200">Galéria</a><a href="rolunk.html"
+                        class="py-2 hover:text-amber-200">Rólunk</a><a href="kapcsolat.html"
+                        class="py-2 hover:text-amber-200">Kapcsolat</a></nav>
+            </details>
+        </div>
+    </header>
+    <div aria-hidden="true" class="flex justify-between border-t border-stone-600 px-4"><span
+            class="h-8 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-5 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-8 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-5 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-8 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-5 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-8 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-5 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-8 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-5 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-8 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
+            class="h-5 flex items-end border-l border-stone-600"><span
+                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span>
+    </div>
+    <main class="mx-auto max-w-6xl space-y-16 px-4 py-12">
+        <div>
+            <h1 class="font-cim text-4xl text-amber-300 sm:text-5xl">Étlap és itallap</h1>
+            <p class="mt-3 max-w-xl text-lg">Az allergéneket a zárójelben lévő számok jelölik.</p>
+        </div>
+        <section class="grid items-start gap-6 md:grid-cols-3">
+            <section class="rounded-lg border border-amber-900/60 bg-stone-900/90 p-6">
+                <h2 class="font-cim text-2xl text-amber-200 sm:text-3xl">Csapolt sörök (0,5 l)</h2>
+                <ul class="mt-4 divide-y divide-stone-700">
+                    <li class="flex justify-between gap-4 py-3"><span>Házi lager (1)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">1 400 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>IPA (1)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">1 890 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Barna sör (1)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">1 790 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Cider</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">1 690 Ft</span></li>
+                </ul>
+            </section>
+            <section class="rounded-lg border border-amber-900/60 bg-stone-900/90 p-6">
+                <h2 class="font-cim text-2xl text-amber-200 sm:text-3xl">Koktélok és rövidek</h2>
+                <ul class="mt-4 divide-y divide-stone-700">
+                    <li class="flex justify-between gap-4 py-3"><span>Gin tonic</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">2 600 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Whisky sour (3)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">2 900 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Pálinka, 4 cl</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">1 800 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Házi limonádé</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">1 200 Ft</span></li>
+                </ul>
+            </section>
+            <section class="rounded-lg border border-amber-900/60 bg-stone-900/90 p-6">
+                <h2 class="font-cim text-2xl text-amber-200 sm:text-3xl">Ételek</h2>
+                <ul class="mt-4 divide-y divide-stone-700">
+                    <li class="flex justify-between gap-4 py-3"><span>BP PB burger (1, 3, 7)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">4 200 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Csirkeszárny (7)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">3 400 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Hagymakarika (1)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">1 900 Ft</span></li>
+                    <li class="flex justify-between gap-4 py-3"><span>Sajttál (7, 8)</span><span
+                            class="whitespace-nowrap font-bold text-amber-300">3 900 Ft</span></li>
+                </ul>
+            </section>
+        </section>
+        <p class="text-sm">1 glutén, 3 tojás, 7 tej, 8 diófélék</p>
+        <section class="grid items-start gap-6 md:grid-cols-3">
+            <figure><img
+                    src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=900&q=70"
+                    alt="Sörcsapok" loading="lazy"
+                    class="h-64 w-full rounded-t-full object-cover ring-4 ring-stone-800">
+                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
+                        href="https://unsplash.com/photos/_fLgxjACz5k">Fábio Alves / Unsplash</a></figcaption>
+            </figure>
+            <figure><img
+                    src="https://images.unsplash.com/photo-1766589221562-e16eeacca795?auto=format&fit=crop&w=900&q=70"
+                    alt="Csirkeszárny szósszal" loading="lazy"
+                    class="h-64 w-full rounded-t-full object-cover ring-4 ring-stone-800">
+                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
+                        href="https://unsplash.com/photos/R3ETmx6ilEM">Diego Arenas de Rodrigo / Unsplash</a>
+                </figcaption>
+            </figure>
+            <figure><img
+                    src="https://images.unsplash.com/photo-1597290282695-edc43d0e7129?auto=format&fit=crop&w=900&q=70"
+                    alt="Italos polc" loading="lazy"
+                    class="h-64 w-full rounded-t-full object-cover ring-4 ring-stone-800">
+                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
+                        href="https://unsplash.com/photos/Lwx-q6OdGAc">Edgar Chaparro / Unsplash</a></figcaption>
+            </figure>
+        </section>
+    </main>
+    <!-- KÖZÖS LÁBLÉC: partials/footer.php -->
+    <footer class="border-t border-amber-900/60 bg-stone-950 text-sm">
+        <div class="mx-auto grid max-w-6xl gap-6 p-6 sm:grid-cols-3">
+            <p>BP PB<br>1075 Budapest, Példa utca 1.<br><a href="tel:+3610000000">+36 1 000 0000</a></p>
+            <p>H-Cs: 16:00-00:00<br>P-Szo: 16:00-02:00<br>V: 16:00-22:00</p>
+            <p><a class="underline" href="tajekoztato.html">Tájékoztató</a><br>18 éven aluliakat alkohollal
+                nem szolgálunk ki.<br>Háttérfotó: <a class="underline"
+                    href="https://unsplash.com/photos/brown-brick-wall-photography-Os18w3ys5jo">yucar studios /
+                    Unsplash</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
