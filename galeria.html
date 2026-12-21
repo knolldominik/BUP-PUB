@@ -1,158 +1,106 @@
 <!DOCTYPE html>
 <html lang="hu">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Galéria | BP PB – Budapest Pub</title>
-    <meta name="description" content="BP PB, téglafalas pub Budapesten: galéria.">
-    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap"
-        rel="stylesheet">
-    <script>tailwind.config = { theme: { extend: { fontFamily: { cim: ['"Alfa Slab One"', 'serif'], sans: ['Karla', 'sans-serif'] } } } }</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galéria - BUP PUB</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
+<body class="bg-gray-900 text-gray-200">
 
-<body class="bg-stone-950 font-sans text-stone-200">
-    <img src="https://images.unsplash.com/photo-1457092716468-97352752b749?auto=format&fit=crop&w=1600&q=60" alt=""
-        class="fixed inset-0 -z-10 h-full w-full object-cover opacity-25">
-    <!-- KÖZÖS FEJLÉC: partials/header.php -->
-    <header class="bg-stone-950/95">
-        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 p-4">
-            <a href="index.html" class="font-cim text-3xl text-amber-300">BP PB</a>
-            <nav class="hidden gap-5 lg:flex"><a href="index.html" class=" hover:text-amber-200">Főoldal</a><a
-                    href="menu.html" class=" hover:text-amber-200">Étlap és itallap</a><a href="foglalas.html"
-                    class=" hover:text-amber-200">Asztalfoglalás</a><a href="esemenyek.html"
-                    class=" hover:text-amber-200">Események</a><a href="galeria.html"
-                    class=" text-amber-300 underline underline-offset-8" aria-current=page>Galéria</a><a
-                    href="rolunk.html" class=" hover:text-amber-200">Rólunk</a><a href="kapcsolat.html"
-                    class=" hover:text-amber-200">Kapcsolat</a></nav>
-            <details class="lg:hidden">
-                <summary class="cursor-pointer rounded border border-stone-600 px-3 py-2">Menü</summary>
-                <nav class="mt-2 flex flex-col"><a href="index.html" class="py-2 hover:text-amber-200">Főoldal</a><a
-                        href="menu.html" class="py-2 hover:text-amber-200">Étlap és itallap</a><a href="foglalas.html"
-                        class="py-2 hover:text-amber-200">Asztalfoglalás</a><a href="esemenyek.html"
-                        class="py-2 hover:text-amber-200">Események</a><a href="galeria.html"
-                        class="py-2 text-amber-300 underline underline-offset-8" aria-current=page>Galéria</a><a
-                        href="rolunk.html" class="py-2 hover:text-amber-200">Rólunk</a><a href="kapcsolat.html"
-                        class="py-2 hover:text-amber-200">Kapcsolat</a></nav>
-            </details>
+    <header>
+        <div class="max-w-6xl mx-auto p-4 flex flex-wrap justify-between items-center fixed top-0 left-0 w-full z-50 bg-gray-900 text-white p-4 shadow-md w-auto">
+            <a href="index.html" class="text-3xl font-bold font-serif text-yellow-400">BUP PUB</a>
+            <nav class="flex flex-wrap gap-4 align-items-end">
+                <a href="index.html" class="hover:text-yellow-400">Főoldal</a>
+                <a href="menu.html" class="hover:text-yellow-400">Étlap</a>
+                <a href="foglalas.html" class="hover:text-yellow-400">Foglalás</a>
+                <a href="esemenyek.html" class="hover:text-yellow-400">Események</a>
+                <a href="galeria.html" class="text-yellow-400">Galéria</a>
+                <a href="rolunk.html" class="hover:text-yellow-400">Rólunk</a>
+                <a href="kapcsolat.html" class="hover:text-yellow-400">Kapcsolat</a>
+            </nav>
         </div>
     </header>
-    <div aria-hidden="true" class="flex justify-between border-t border-stone-600 px-4"><span
-            class="h-8 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-5 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-8 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-5 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-8 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-5 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-8 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-5 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-8 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-5 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-8 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span><span
-            class="h-5 flex items-end border-l border-stone-600"><span
-                class="-ml-1.5 -mb-2 h-3 w-3 rounded-full bg-amber-200 shadow-[0_0_18px_6px_rgba(251,191,36,0.55)]"></span></span>
-    </div>
-    <main class="mx-auto max-w-6xl space-y-16 px-4 py-12">
-        <div>
-            <h1 class="font-cim text-4xl text-amber-300 sm:text-5xl">Galéria</h1>
-            <p class="mt-3 max-w-xl text-lg">Hangulatképek a fényekről, a pultról és az asztalokról.</p>
-        </div>
-        <section class="grid items-start gap-6 md:grid-cols-3">
-            <figure><img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=900&q=70"
-                    alt="Izzószálas lámpák a bárpult felett" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/Zrp9b3PMIy8">qui nguyen / Unsplash</a></figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1756476871898-b0040294197a?auto=format&fit=crop&w=900&q=70"
-                    alt="Nagy ablak, kilátás a városi házakra" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/9M1K_ypehgo">Luna Wang / Unsplash</a></figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1779372178480-28385582bf53?auto=format&fit=crop&w=900&q=70"
-                    alt="Vendégek egy díszes fapultnál" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/gmCxK7_mIRo">Jonathan Borba / Unsplash</a></figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1779455664988-79df81782a53?auto=format&fit=crop&w=900&q=70"
-                    alt="Élőzene a pubban" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/8A4ZnQ9vxYg">Jonathan Borba / Unsplash</a></figcaption>
-            </figure>
-            <figure><img src="https://images.unsplash.com/photo-1546622891-02c72c1537b6?auto=format&fit=crop&w=900&q=70"
-                    alt="Sörcsapolás" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/VJXLzQi5TlE">Amie Johnson / Unsplash</a></figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=900&q=70"
-                    alt="Sörcsapok" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/_fLgxjACz5k">Fábio Alves / Unsplash</a></figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1597290282695-edc43d0e7129?auto=format&fit=crop&w=900&q=70"
-                    alt="Italos polc" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/Lwx-q6OdGAc">Edgar Chaparro / Unsplash</a></figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1538488881038-e252a119ace7?auto=format&fit=crop&w=900&q=70"
-                    alt="Vendégek az asztaloknál" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/aEQjSheM5lc">Eric Tompkins / Unsplash</a></figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1766589221195-34da47a852c5?auto=format&fit=crop&w=900&q=70"
-                    alt="Dupla sajtburger sült krumplival és sörrel" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/_etYiS0ohIY">Diego Arenas de Rodrigo / Unsplash</a>
-                </figcaption>
-            </figure>
-            <figure><img
-                    src="https://images.unsplash.com/photo-1766589221562-e16eeacca795?auto=format&fit=crop&w=900&q=70"
-                    alt="Csirkeszárny szósszal" loading="lazy"
-                    class="h-80 w-full rounded-t-full object-cover ring-4 ring-stone-800">
-                <figcaption class="mt-2 text-xs text-stone-400">Fotó: <a class="underline"
-                        href="https://unsplash.com/photos/R3ETmx6ilEM">Diego Arenas de Rodrigo / Unsplash</a>
-                </figcaption>
-            </figure>
-        </section>
-    </main>
-    <!-- KÖZÖS LÁBLÉC: partials/footer.php -->
-    <footer class="border-t border-amber-900/60 bg-stone-950 text-sm">
-        <div class="mx-auto grid max-w-6xl gap-6 p-6 sm:grid-cols-3">
-            <p>BP PB<br>1075 Budapest, Példa utca 1.<br><a href="tel:+3610000000">+36 1 000 0000</a></p>
-            <p>H-Cs: 16:00-00:00<br>P-Szo: 16:00-02:00<br>V: 16:00-22:00</p>
-            <p><a class="underline" href="tajekoztato.html">Tájékoztató</a><br>18 éven aluliakat alkohollal
-                nem szolgálunk ki.<br>Háttérfotó: <a class="underline"
-                    href="https://unsplash.com/photos/brown-brick-wall-photography-Os18w3ys5jo">yucar studios /
-                    Unsplash</a></p>
-        </div>
-    </footer>
-</body>
 
+    <div class="bg-cover bg-center bg-fixed" style="background-image: url('https://images.unsplash.com/photo-1457092716468-97352752b749?auto=format&fit=crop&w=1600&q=60')">
+    <div class="min-h-screen bg-black bg-opacity-80">
+    <main class="max-w-6xl mx-auto px-4 pt-32 pb-16">
+
+        <h1 class="text-4xl md:text-6xl font-bold font-serif text-yellow-400 mb-4">Galéria</h1>
+        <p class="text-lg md:text-xl mb-12">Képek vendégektől vendégeknek.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1779372178480-28385582bf53?auto=format&fit=crop&w=800&q=70" alt="Vendégek a pultnál" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/gmCxK7_mIRo" class="underline">Jonathan Borba / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1779455664988-79df81782a53?auto=format&fit=crop&w=800&q=70" alt="Élőzene" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/8A4ZnQ9vxYg" class="underline">Jonathan Borba / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1546622891-02c72c1537b6?auto=format&fit=crop&w=800&q=70" alt="Sörcsapolás" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/VJXLzQi5TlE" class="underline">Amie Johnson / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=800&q=70" alt="Sörcsapok" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/_fLgxjACz5k" class="underline">Fábio Alves / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1597290282695-edc43d0e7129?auto=format&fit=crop&w=800&q=70" alt="Italos polc" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/Lwx-q6OdGAc" class="underline">Edgar Chaparro / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1538488881038-e252a119ace7?auto=format&fit=crop&w=800&q=70" alt="Vendégek az asztaloknál" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/aEQjSheM5lc" class="underline">Eric Tompkins / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1766589221195-34da47a852c5?auto=format&fit=crop&w=800&q=70" alt="Burger és sör" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/_etYiS0ohIY" class="underline">Diego Arenas de Rodrigo / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1766589221562-e16eeacca795?auto=format&fit=crop&w=800&q=70" alt="Csirkeszárny" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/R3ETmx6ilEM" class="underline">Diego Arenas de Rodrigo / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1756476871898-b0040294197a?auto=format&fit=crop&w=800&q=70" alt="Nagy ablak a házakra" class="w-full h-64 object-cover rounded-lg">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/9M1K_ypehgo" class="underline">Luna Wang / Unsplash</a></p>
+            </div>
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=70" alt="Lámpák a pult felett" class="w-full h-64 object-cover rounded-lg transition-transform duration-300 ease-in-out hover:scale-110 img-fluid">
+                <p class="text-sm text-gray-400 mt-1">Fotó: <a href="https://unsplash.com/photos/Zrp9b3PMIy8" class="underline">qui nguyen / Unsplash</a></p>
+            </div>
+        </div>
+    </main>
+    </div>
+    </div>
+    <p class="bg-black text-center text-sm text-gray-400 p-2">Háttérfotó: <a href="https://unsplash.com/photos/brown-brick-wall-photography-Os18w3ys5jo" class="underline">yucar studios / Unsplash</a></p>
+
+    <footer class="bg-black text-center p-6">
+        <p>BUP PUB - 1075 Budapest, Példa utca 12. - +36 1 000 0000</p>
+        <p>H-Cs: 16:00-02:00, P-Szo: 16:00-04:00, V: 16:00-00:00</p>
+        <p>18 éven aluliakat alkohollal nem szolgálunk ki</p>
+        <p>Ez csak egy egyéni projekt, nem valós helyszín</p>
+    </footer>
+
+    <script>
+        const elemek = document.querySelectorAll('.reveal');
+
+        const figyelo = new IntersectionObserver((bejegyzesek) => {
+            bejegyzesek.forEach((b) => {
+                if (b.isIntersecting) {
+                    b.target.classList.remove('opacity-0', 'translate-y-8');
+                    figyelo.unobserve(b.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        elemek.forEach((e, i) => {
+            e.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-1000');
+            figyelo.observe(e);
+        });
+    </script>
+
+</body>
 </html>
