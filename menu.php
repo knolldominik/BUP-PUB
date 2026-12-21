@@ -1,3 +1,14 @@
+<?php
+
+$adatok = require 'php/TermekAdatok.php';
+
+require_once 'php/TermekRepository.php';
+
+$repo = new TermekRepository($adatok);
+
+?>
+
+
 <!DOCTYPE html>
 <html lang="hu">
 <head>
@@ -13,7 +24,7 @@
             <a href="index.html" class="text-3xl font-bold font-serif text-yellow-400">BUP PUB</a>
             <nav class="flex flex-wrap gap-4 align-items-end">
                 <a href="index.html" class="hover:text-yellow-400">Főoldal</a>
-                <a href="menu.html" class="text-yellow-400">Étlap</a>
+                <a href="menu.php" class="text-yellow-400">Étlap</a>
                 <a href="foglalas.html" class="hover:text-yellow-400">Foglalás</a>
                 <a href="esemenyek.html" class="hover:text-yellow-400">Események</a>
                 <a href="galeria.html" class="hover:text-yellow-400">Galéria</a>
@@ -28,9 +39,9 @@
     <main class="max-w-6xl mx-auto px-4 pt-32 pb-16">
 
         <h1 class="text-4xl md:text-6xl font-bold font-serif text-yellow-400 mb-4">Étlap és itallap</h1>
-        <p class="text-lg md:text-xl mb-12">Az allergéneket a zárójelben lévő számok jelölik.</p>
+        <p class="text-lg md:text-xl mb-12">Válogass <?= $repo->countItal() ?> alkoholos ital és <?= $repo->countEtel() ?> étel vagy nasi közül</p>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <!-- <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div class="reveal bg-gray-800 rounded-lg p-6">
                 <h2 class="text-xl font-bold text-yellow-400 mb-2">Csapolt sörök (0,5 l)</h2>
                 <ul><li class="flex justify-between py-2 border-b border-gray-700"><span>Házi lager (1)</span><span class="text-yellow-400">1 400 Ft</span></li><li class="flex justify-between py-2 border-b border-gray-700"><span>IPA (1)</span><span class="text-yellow-400">1 890 Ft</span></li><li class="flex justify-between py-2 border-b border-gray-700"><span>Barna sör (1)</span><span class="text-yellow-400">1 790 Ft</span></li><li class="flex justify-between py-2 border-b border-gray-700"><span>Cider</span><span class="text-yellow-400">1 690 Ft</span></li></ul>
@@ -43,7 +54,8 @@
                 <h2 class="text-xl font-bold text-yellow-400 mb-2">Ételek</h2>
                 <ul><li class="flex justify-between py-2 border-b border-gray-700"><span>Burger (1, 3, 7)</span><span class="text-yellow-400">4 200 Ft</span></li><li class="flex justify-between py-2 border-b border-gray-700"><span>Csirkeszárny (7)</span><span class="text-yellow-400">3 400 Ft</span></li><li class="flex justify-between py-2 border-b border-gray-700"><span>Hagymakarika (1)</span><span class="text-yellow-400">1 900 Ft</span></li><li class="flex justify-between py-2 border-b border-gray-700"><span>Sajttál (7, 8)</span><span class="text-yellow-400">3 900 Ft</span></li></ul>
             </div>
-        </div><p class="reveal text-sm text-gray-400 mb-12">1 glutén, 3 tojás, 7 tej, 8 diófélék</p>
+        </div>
+        <p class="reveal text-sm text-gray-400 mb-12">1 glutén, 3 tojás, 7 tej, 8 diófélék</p> -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div class="reveal">
                 <img src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=800&q=70" alt="Sörcsapok" class="w-full h-64 object-cover rounded-lg transition-transform duration-300 ease-in-out hover:scale-110 img-fluid">
