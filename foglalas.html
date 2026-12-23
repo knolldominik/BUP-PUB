@@ -13,7 +13,7 @@
             <a href="index.html" class="text-3xl font-bold font-serif text-yellow-400">BUP PUB</a>
             <nav class="flex flex-wrap gap-4 align-items-end">
                 <a href="index.html" class="hover:text-yellow-400">Főoldal</a>
-                <a href="menu.php" class="hover:text-yellow-400">Étlap</a>
+                <a href="menu.html" class="hover:text-yellow-400">Étlap</a>
                 <a href="foglalas.html" class="text-yellow-400">Foglalás</a>
                 <a href="esemenyek.html" class="hover:text-yellow-400">Események</a>
                 <a href="galeria.html" class="hover:text-yellow-400">Galéria</a>
@@ -28,7 +28,7 @@
     <main class="max-w-6xl mx-auto px-4 pt-32 pb-16">
 
         <h1 class="text-4xl md:text-6xl font-bold font-serif text-yellow-400 mb-4">Asztalfoglalás</h1>
-        <p class="text-lg md:text-xl mb-12">A foglalás a visszaigazoló e-maillel válik véglegessé. 10 fő felett hívj minket.</p>
+        <p class="text-lg md:text-xl mb-12">Foglalj asztalt, hogy biztosítsd a helyed</p>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <form action="foglalas.php" method="post" class="reveal bg-gray-800 rounded-lg p-6 space-y-4 md:col-span-2">
@@ -41,7 +41,7 @@
                 <label class="block">Hol szeretnél ülni?<select name="hely" class="w-full bg-gray-900 border border-gray-600 rounded p-2 mt-1"><option value="mindegy">Mindegy</option><option value="ablak">Ablak mellett</option><option value="pult">Pultnál</option></select></label>
                 <label class="block">Megjegyzés<textarea name="megjegyzes" rows="4"  class="w-full bg-gray-900 border border-gray-600 rounded p-2 mt-1"></textarea></label>
                 <input type="text" name="weboldal" class="hidden" tabindex="-1" autocomplete="off">
-                <label class="block"><input type="checkbox" name="adatkezeles" required class="mr-2">Elfogadom az <a href="adatvedelem.html" class="underline">adatkezelési tájékoztatót</a></label>
+                <label class="block"><input type="checkbox" name="adatkezeles" required class="mr-2">Elfogadom az adatkezelési tájékoztatót</label>
                 <button type="submit" class="bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 px-6 rounded">Foglalás elküldése</button>
             </form>
             <div class="reveal">
